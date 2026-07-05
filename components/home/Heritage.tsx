@@ -10,7 +10,7 @@ export function Heritage() {
         <Reveal>
           <div className="relative aspect-[4/5] w-full overflow-hidden bg-brand-cream">
             <Image
-              src="https://images.unsplash.com/photo-1591116318584-96e8f28b8b8f?auto=format&fit=crop&w=1200&q=80"
+              src="/images/scene-heritage.svg"
               alt="Weaving and textile craftsmanship"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"

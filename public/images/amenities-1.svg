@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-label="Amenities">
+  
+  <defs>
+    <linearGradient id="bg201" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdfc"/>
+      <stop offset="1" stop-color="#fbf1ed"/>
+    </linearGradient>
+    <radialGradient id="hi201" cx="0.5" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh201" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#3c2b26" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="1000" fill="url(#bg201)"/>
+  <rect width="1000" height="1000" fill="url(#hi201)"/>
+  <g filter="url(#sh201)"><rect x="306.86033989302814" y="357.2494073410053" width="66.2793202139437" height="165.50118531798947" rx="18.55820965990424" fill="#fdf8f6" stroke="#e9ddd8" stroke-width="1.3"/><rect x="325.4185495529324" y="337.38926510284654" width="29.16290089413523" height="23.170165944518526" rx="3" fill="#fdf8f6" stroke="#e9ddd8" stroke-width="1.1"/><rect x="465.5410349974409" y="367.29608885827474" width="68.91793000511825" height="145.40782228345054" rx="19.297020401433112" fill="#faf2ee" stroke="#e9ddd8" stroke-width="1.3"/><rect x="484.83805539887396" y="349.84715018426067" width="30.32388920225203" height="20.357095119683077" rx="3" fill="#faf2ee" stroke="#e9ddd8" stroke-width="1.1"/><rect x="626.5620481781662" y="347.2077057103161" width="66.87590364366768" height="185.58458857936785" rx="18.725253020226955" fill="#f6ede9" stroke="#e9ddd8" stroke-width="1.3"/><rect x="645.2873011983932" y="324.9375550807919" width="29.42539760321378" height="25.9818424011115" rx="3" fill="#f6ede9" stroke="#e9ddd8" stroke-width="1.1"/></g>
+  
+    <g font-family="Georgia, 'Cormorant Garamond', serif">
+      <circle cx="430.75" cy="884" r="4" fill="#ad051d"/>
+      <text x="50%" y="890" text-anchor="middle" font-size="35"
+        fill="#262826" letter-spacing="1">Amenities</text>
+      <text x="50%" y="940" text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif" font-size="18"
+        fill="#8a7d78" letter-spacing="5">RHT · BEYOND LINEN</text>
+    </g>
+</svg>

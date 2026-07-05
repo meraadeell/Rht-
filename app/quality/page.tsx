@@ -69,7 +69,7 @@ export default function QualityPage() {
           <Reveal>
             <div className="relative aspect-[4/3] overflow-hidden bg-white">
               <Image
-                src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?auto=format&fit=crop&w=1200&q=80"
+                src="/images/scene-quality.svg"
                 alt="Textile manufacturing and quality control"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"

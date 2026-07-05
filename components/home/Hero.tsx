@@ -8,7 +8,7 @@ export function Hero() {
   return (
     <section className="relative min-h-[86vh] w-full overflow-hidden">
       <Image
-        src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=2000&q=80"
+        src="/images/scene-hero.svg"
         alt="Crisp white linen draped across a luxury hotel bed"
         fill
         priority

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Bed Linen">
+  
+  <defs>
+    <linearGradient id="bg99" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdfc"/>
+      <stop offset="1" stop-color="#fbf1ed"/>
+    </linearGradient>
+    <radialGradient id="hi99" cx="0.5" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh99" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#3c2b26" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg99)"/>
+  <rect width="1600" height="1000" fill="url(#hi99)"/>
+  <g filter="url(#sh99)"><path d="M -20 303.098875916563
+      C 496.9044354557991 183.09887591656297, 1173.1979396566749 443.098875916563, 1620 303.098875916563
+      L 1620 1020 L -20 1020 Z"
+      fill="#ffffff" stroke="#efe4df" stroke-width="1.2" opacity="0.98"/><path d="M -20 394.3708426784724
+      C 503.2293326035142 274.3708426784724, 1122.6227401196957 534.3708426784724, 1620 394.3708426784724
+      L 1620 1020 L -20 1020 Z"
+      fill="#fdf8f6" stroke="#efe4df" stroke-width="1.2" opacity="0.98"/><path d="M -20 484.0701459059492
+      C 539.2922096699476 364.0701459059492, 1163.0717452242968 624.0701459059492, 1620 484.0701459059492
+      L 1620 1020 L -20 1020 Z"
+      fill="#faf2ee" stroke="#efe4df" stroke-width="1.2" opacity="0.98"/><path d="M -20 578.5867761522532
+      C 485.43526466935873 458.58677615225315, 1171.6946399956942 718.5867761522532, 1620 578.5867761522532
+      L 1620 1020 L -20 1020 Z"
+      fill="#f6ede9" stroke="#efe4df" stroke-width="1.2" opacity="0.98"/></g>
+  
+    <g font-family="Georgia, 'Cormorant Garamond', serif">
+      <circle cx="730.75" cy="884" r="4" fill="#ad051d"/>
+      <text x="50%" y="890" text-anchor="middle" font-size="35"
+        fill="#262826" letter-spacing="1">Bed Linen</text>
+      <text x="50%" y="940" text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif" font-size="18"
+        fill="#8a7d78" letter-spacing="5">RHT · BEYOND LINEN</text>
+    </g>
+</svg>

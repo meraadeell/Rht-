@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-label="Bath">
+  
+  <defs>
+    <linearGradient id="bg101" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdfc"/>
+      <stop offset="1" stop-color="#fbf1ed"/>
+    </linearGradient>
+    <radialGradient id="hi101" cx="0.5" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh101" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#3c2b26" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="1000" fill="url(#bg101)"/>
+  <rect width="1000" height="1000" fill="url(#hi101)"/>
+  <g filter="url(#sh101)"><rect x="281.10810304682514" y="251.50000000000003" width="466.2879498830476" height="52" rx="18.2" fill="#ffffff" stroke="#eaddd8" stroke-width="1.2"/><line x1="291.10810304682514" y1="277.5" x2="737.3960529298727" y2="277.5" stroke="#f0e6e1" stroke-width="1"/><rect x="285.4066275846024" y="326.90000000000003" width="441.0169091552874" height="52" rx="18.2" fill="#fdf8f6" stroke="#eaddd8" stroke-width="1.2"/><line x1="295.4066275846024" y1="352.90000000000003" x2="716.4235367398899" y2="352.90000000000003" stroke="#f0e6e1" stroke-width="1"/><rect x="289.3782156043161" y="402.3" width="443.9515402096443" height="52" rx="18.2" fill="#faf2ee" stroke="#eaddd8" stroke-width="1.2"/><line x1="299.3782156043161" y1="428.3" x2="723.3297558139603" y2="428.3" stroke="#f0e6e1" stroke-width="1"/><rect x="279.5617694194848" y="477.7" width="464.156855797125" height="52" rx="18.2" fill="#f6ede9" stroke="#eaddd8" stroke-width="1.2"/><line x1="289.5617694194848" y1="503.7" x2="733.7186252166098" y2="503.7" stroke="#f0e6e1" stroke-width="1"/><rect x="246.9269085974193" y="553.1" width="513.5271413678782" height="52" rx="18.2" fill="#fff9f7" stroke="#eaddd8" stroke-width="1.2"/><line x1="256.9269085974193" y1="579.1" x2="750.4540499652976" y2="579.1" stroke="#f0e6e1" stroke-width="1"/></g>
+  
+    <g font-family="Georgia, 'Cormorant Garamond', serif">
+      <circle cx="447" cy="884" r="4" fill="#ad051d"/>
+      <text x="50%" y="890" text-anchor="middle" font-size="35"
+        fill="#262826" letter-spacing="1">Bath</text>
+      <text x="50%" y="940" text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif" font-size="18"
+        fill="#8a7d78" letter-spacing="5">RHT · BEYOND LINEN</text>
+    </g>
+</svg>

@@ -32,66 +32,28 @@ export type CategoryMeta = {
 };
 
 /**
- * Curated Unsplash imagery — crisp white linens, towels, bedding, spa interiors.
- * All served through the Unsplash CDN and rendered with next/image.
+ * Self-hosted placeholder imagery — soft white / cream editorial graphics
+ * evoking folded linen, stacked towels and bathrobes, generated into
+ * `public/images` (see `scripts/gen-images.mjs`). No external CDN dependency.
+ * Swap these paths for real photography when it's available.
  */
-const img = (id: string, w = 1200) =>
-  `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=80`;
+const pool = (slug: string, n = 6) =>
+  Array.from({ length: n }, (_, i) => `/images/${slug}-${i + 1}.svg`);
 
-// Pools of white / neutral hospitality imagery, grouped by theme.
-const BED = [
-  'photo-1522771739844-6a9f6d5f14af',
-  'photo-1505693416388-ac5ce068fe85',
-  'photo-1611892440504-42a792e24d32',
-  'photo-1616594039964-ae9021a400a0',
-  'photo-1560185007-cde436f6a4d0',
-  'photo-1631049307264-da0ec9d70304',
-  'photo-1595526114035-0d45ed16cfbf',
-  'photo-1560448204-e02f11c3d0e2',
-];
+const wide = (slug: string) => `/images/${slug}-wide.svg`;
 
-const BATH = [
-  'photo-1584100936595-c0654b55a2e6',
-  'photo-1616627561950-9f746e330187',
-  'photo-1556909212-d5b604d0c90d',
-  'photo-1620641788421-7a1c342ea42e',
-  'photo-1600607687920-4e2a09cf159d',
-  'photo-1552321554-5fefe8c9ef14',
-  'photo-1507652313519-d4e9174996dd',
-  'photo-1584622650111-993a426fbf0a',
-];
+const BED = pool('bed-linen');
+const BATH = pool('bath');
+const AMENITY = pool('amenities');
+const APPAREL = pool('apparel');
+const HEALTH = pool('healthcare');
 
-const AMENITY = [
-  'photo-1600369671236-e74521d4b6ad',
-  'photo-1608248543803-ba4f8c70ae0b',
-  'photo-1522338242992-e1a54906a8da',
-  'photo-1570194065650-d99fb4bedf0a',
-  'photo-1585232004423-244e0e6904e3',
-  'photo-1583947215259-38e31be8751f',
-];
+const img = (p: string) => p;
 
-const APPAREL = [
-  'photo-1521572163474-6864f9cf17ab',
-  'photo-1489987707025-afc232f7f3e2',
-  'photo-1556905055-8f358a7a47b2',
-  'photo-1618354691373-d851c5c3a990',
-  'photo-1594938298603-c8148c4dae35',
-  'photo-1503341504253-dff4815485f1',
-];
-
-const HEALTH = [
-  'photo-1587351021759-3e566b6af7cc',
-  'photo-1516549655169-df83a0774514',
-  'photo-1538108149393-fbbd81895907',
-  'photo-1519494026892-80bbd2d6fd0d',
-  'photo-1631217868264-e5b90bb7e133',
-  'photo-1583324113626-70df0f4deaab',
-];
-
-const pick = (pool: string[], seed: number, count = 4) => {
+const pick = (arr: string[], seed: number, count = 4) => {
   const out: string[] = [];
   for (let i = 0; i < count; i++) {
-    out.push(img(pool[(seed + i) % pool.length]));
+    out.push(arr[(seed + i) % arr.length]);
   }
   return out;
 };
@@ -103,7 +65,7 @@ export const CATEGORIES: CategoryMeta[] = [
     short: 'Bed Linen',
     blurb:
       'Sateen and percale sheeting, duvet covers, pillowcases and protectors — pure white, woven for the industrial laundry cycle.',
-    image: img(BED[0], 1400),
+    image: wide('bed-linen'),
   },
   {
     slug: 'bath',
@@ -111,7 +73,7 @@ export const CATEGORIES: CategoryMeta[] = [
     short: 'Bath Towels',
     blurb:
       'Bath sheets to face towels in dense Pakistani cotton, 450–1120 GSM. Deep pile, fast drying, pure white throughout.',
-    image: img(BATH[0], 1400),
+    image: wide('bath'),
   },
   {
     slug: 'amenities',
@@ -119,7 +81,7 @@ export const CATEGORIES: CategoryMeta[] = [
     short: 'Amenities',
     blurb:
       'The finishing touches — slippers, laundry bags, vanity kits and guest essentials that complete the room.',
-    image: img(AMENITY[0], 1400),
+    image: wide('amenities'),
   },
   {
     slug: 'apparel',
@@ -127,7 +89,7 @@ export const CATEGORIES: CategoryMeta[] = [
     short: 'Apparel',
     blurb:
       'Housekeeping, F&B, culinary and spa uniforms tailored for the demands of a working property.',
-    image: img(APPAREL[0], 1400),
+    image: wide('apparel'),
   },
   {
     slug: 'healthcare',
@@ -135,7 +97,7 @@ export const CATEGORIES: CategoryMeta[] = [
     short: 'Healthcare',
     blurb:
       'Patient gowns, surgical drapes, scrubs and hospital linen produced to clinical hygiene standards.',
-    image: img(HEALTH[0], 1400),
+    image: wide('healthcare'),
   },
 ];
 

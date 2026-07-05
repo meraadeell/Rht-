@@ -46,7 +46,7 @@ export default function AboutPage() {
         <Reveal>
           <div className="relative aspect-[4/5] overflow-hidden bg-brand-cream">
             <Image
-              src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=1200&q=80"
+              src="/images/scene-about.svg"
               alt="Textile craftsmanship and folded white linen"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
