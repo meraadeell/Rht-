@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-label="Since 1992">
+  
+  <defs>
+    <linearGradient id="bg9002" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdfc"/>
+      <stop offset="1" stop-color="#fbf1ed"/>
+    </linearGradient>
+    <radialGradient id="hi9002" cx="0.5" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh9002" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#3c2b26" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#bg9002)"/>
+  <rect width="1200" height="1500" fill="url(#hi9002)"/>
+  <g filter="url(#sh9002)"><rect x="276.66168097584375" y="264.15000000000003" width="651.241536157376" height="78" rx="27.299999999999997" fill="#ffffff" stroke="#eaddd8" stroke-width="1.2"/><line x1="286.66168097584375" y1="303.15000000000003" x2="917.9032171332198" y2="303.15000000000003" stroke="#f0e6e1" stroke-width="1"/><rect x="311.8662392754681" y="377.25" width="606.0272667730943" height="78" rx="27.299999999999997" fill="#fdf8f6" stroke="#eaddd8" stroke-width="1.2"/><line x1="321.8662392754681" y1="416.25" x2="907.8935060485624" y2="416.25" stroke="#f0e6e1" stroke-width="1"/><rect x="278.2151279974846" y="490.35" width="646.3842599365626" height="78" rx="27.299999999999997" fill="#faf2ee" stroke="#eaddd8" stroke-width="1.2"/><line x1="288.2151279974846" y1="529.35" x2="914.5993879340472" y2="529.35" stroke="#f0e6e1" stroke-width="1"/><rect x="300.4190500244316" y="603.45" width="632.383355795256" height="78" rx="27.299999999999997" fill="#f6ede9" stroke="#eaddd8" stroke-width="1.2"/><line x1="310.4190500244316" y1="642.45" x2="922.8024058196876" y2="642.45" stroke="#f0e6e1" stroke-width="1"/><rect x="293.38710809729145" y="716.5500000000001" width="594.1466405103525" height="78" rx="27.299999999999997" fill="#fff9f7" stroke="#eaddd8" stroke-width="1.2"/><line x1="303.38710809729145" y1="755.5500000000001" x2="877.5337486076439" y2="755.5500000000001" stroke="#f0e6e1" stroke-width="1"/><rect x="312.67475242448006" y="829.6500000000001" width="561.5962806530117" height="78" rx="27.299999999999997" fill="#ffffff" stroke="#eaddd8" stroke-width="1.2"/><line x1="322.67475242448006" y1="868.6500000000001" x2="864.2710330774918" y2="868.6500000000001" stroke="#f0e6e1" stroke-width="1"/><rect x="306.26628511479026" y="942.7500000000001" width="580.5206941480582" height="78" rx="27.299999999999997" fill="#fdf8f6" stroke="#eaddd8" stroke-width="1.2"/><line x1="316.26628511479026" y1="981.7500000000001" x2="876.7869792628485" y2="981.7500000000001" stroke="#f0e6e1" stroke-width="1"/></g>
+  
+    <g font-family="Georgia, 'Cormorant Garamond', serif">
+      <circle cx="527.5" cy="1329" r="4" fill="#ad051d"/>
+      <text x="50%" y="1335" text-anchor="middle" font-size="53"
+        fill="#262826" letter-spacing="1">Since 1992</text>
+      <text x="50%" y="1410" text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif" font-size="27"
+        fill="#8a7d78" letter-spacing="5">RHT · BEYOND LINEN</text>
+    </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-label="Healthcare">
+  
+  <defs>
+    <linearGradient id="bg405" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdfc"/>
+      <stop offset="1" stop-color="#fbf1ed"/>
+    </linearGradient>
+    <radialGradient id="hi405" cx="0.5" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh405" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#3c2b26" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="1000" fill="url(#bg405)"/>
+  <rect width="1000" height="1000" fill="url(#hi405)"/>
+  <g filter="url(#sh405)"><rect x="261.2127231212696" y="213.8" width="455.1575972116757" height="52" rx="18.2" fill="#ffffff" stroke="#eaddd8" stroke-width="1.2"/><line x1="271.2127231212696" y1="239.8" x2="706.3703203329453" y2="239.8" stroke="#f0e6e1" stroke-width="1"/><rect x="275.9825121712849" y="289.2" width="436.2096816657155" height="52" rx="18.2" fill="#fdf8f6" stroke="#eaddd8" stroke-width="1.2"/><line x1="285.9825121712849" y1="315.2" x2="702.1921938370003" y2="315.2" stroke="#f0e6e1" stroke-width="1"/><rect x="283.84091426243447" y="364.59999999999997" width="457.14161164877197" height="52" rx="18.2" fill="#faf2ee" stroke="#eaddd8" stroke-width="1.2"/><line x1="293.84091426243447" y1="390.59999999999997" x2="730.9825259112064" y2="390.59999999999997" stroke="#f0e6e1" stroke-width="1"/><rect x="265.2094078588043" y="439.99999999999994" width="471.8256124178461" height="52" rx="18.2" fill="#f6ede9" stroke="#eaddd8" stroke-width="1.2"/><line x1="275.2094078588043" y1="465.99999999999994" x2="727.0350202766504" y2="465.99999999999994" stroke="#f0e6e1" stroke-width="1"/><rect x="299.3639311294945" y="515.4" width="404.6089221242931" height="52" rx="18.2" fill="#fff9f7" stroke="#eaddd8" stroke-width="1.2"/><line x1="309.3639311294945" y1="541.4" x2="693.9728532537875" y2="541.4" stroke="#f0e6e1" stroke-width="1"/><rect x="277.41409397771076" y="590.8" width="429.72962770436976" height="52" rx="18.2" fill="#ffffff" stroke="#eaddd8" stroke-width="1.2"/><line x1="287.41409397771076" y1="616.8" x2="697.1437216820805" y2="616.8" stroke="#f0e6e1" stroke-width="1"/></g>
+  
+    <g font-family="Georgia, 'Cormorant Garamond', serif">
+      <circle cx="427.5" cy="884" r="4" fill="#ad051d"/>
+      <text x="50%" y="890" text-anchor="middle" font-size="35"
+        fill="#262826" letter-spacing="1">Healthcare</text>
+      <text x="50%" y="940" text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif" font-size="18"
+        fill="#8a7d78" letter-spacing="5">RHT · BEYOND LINEN</text>
+    </g>
+</svg>

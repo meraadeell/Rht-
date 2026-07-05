@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Quality">
+  
+  <defs>
+    <linearGradient id="bg9004" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdfc"/>
+      <stop offset="1" stop-color="#fbf1ed"/>
+    </linearGradient>
+    <radialGradient id="hi9004" cx="0.5" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh9004" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#3c2b26" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg9004)"/>
+  <rect width="1200" height="900" fill="url(#hi9004)"/>
+  <g filter="url(#sh9004)"><rect x="275.97326565788046" y="158.49" width="679.2163580102304" height="46.8" rx="16.38" fill="#ffffff" stroke="#eaddd8" stroke-width="1.2"/><line x1="285.97326565788046" y1="181.89000000000001" x2="945.1896236681108" y2="181.89000000000001" stroke="#f0e6e1" stroke-width="1"/><rect x="310.483953530563" y="226.35000000000002" width="560.7629793814608" height="46.8" rx="16.38" fill="#fdf8f6" stroke="#eaddd8" stroke-width="1.2"/><line x1="320.483953530563" y1="249.75000000000003" x2="861.2469329120238" y2="249.75000000000003" stroke="#f0e6e1" stroke-width="1"/><rect x="274.358745200217" y="294.21000000000004" width="644.1663581791664" height="46.8" rx="16.38" fill="#faf2ee" stroke="#eaddd8" stroke-width="1.2"/><line x1="284.358745200217" y1="317.61" x2="908.5251033793834" y2="317.61" stroke="#f0e6e1" stroke-width="1"/><rect x="284.7906753215338" y="362.07000000000005" width="664.8950844128887" height="46.8" rx="16.38" fill="#f6ede9" stroke="#eaddd8" stroke-width="1.2"/><line x1="294.7906753215338" y1="385.47" x2="939.6857597344224" y2="385.47" stroke="#f0e6e1" stroke-width="1"/><rect x="258.5160289484973" y="429.93000000000006" width="657.2252921696821" height="46.8" rx="16.38" fill="#fff9f7" stroke="#eaddd8" stroke-width="1.2"/><line x1="268.5160289484973" y1="453.33000000000004" x2="905.7413211181795" y2="453.33000000000004" stroke="#f0e6e1" stroke-width="1"/><rect x="308.905617086592" y="497.7900000000001" width="565.8025695692695" height="46.8" rx="16.38" fill="#ffffff" stroke="#eaddd8" stroke-width="1.2"/><line x1="318.905617086592" y1="521.19" x2="864.7081866558615" y2="521.19" stroke="#f0e6e1" stroke-width="1"/><rect x="318.5548680070137" y="565.6500000000001" width="588.8225702030023" height="46.8" rx="16.38" fill="#fdf8f6" stroke="#eaddd8" stroke-width="1.2"/><line x1="328.5548680070137" y1="589.0500000000001" x2="897.377438210016" y2="589.0500000000001" stroke="#f0e6e1" stroke-width="1"/></g>
+  
+    <g font-family="Georgia, 'Cormorant Garamond', serif">
+      <circle cx="537.25" cy="795" r="4" fill="#ad051d"/>
+      <text x="50%" y="801" text-anchor="middle" font-size="32"
+        fill="#262826" letter-spacing="1">Quality</text>
+      <text x="50%" y="846" text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif" font-size="16"
+        fill="#8a7d78" letter-spacing="5">RHT · BEYOND LINEN</text>
+    </g>
+</svg>

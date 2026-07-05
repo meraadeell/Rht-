@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1200" viewBox="0 0 2000 1200" role="img" aria-label="Beyond Linen">
+  
+  <defs>
+    <linearGradient id="bg9001" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdfc"/>
+      <stop offset="1" stop-color="#fbf1ed"/>
+    </linearGradient>
+    <radialGradient id="hi9001" cx="0.5" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="sh9001" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#3c2b26" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <rect width="2000" height="1200" fill="url(#bg9001)"/>
+  <rect width="2000" height="1200" fill="url(#hi9001)"/>
+  <g filter="url(#sh9001)"><path d="M -20 368.43788571003824
+      C 675.7386180572212 224.43788571003824, 1570.435290643945 536.4378857100382, 2020 368.43788571003824
+      L 2020 1220 L -20 1220 Z"
+      fill="#ffffff" stroke="#efe4df" stroke-width="1.2" opacity="0.98"/><path d="M -20 470.96236246079206
+      C 653.464426426217 326.96236246079206, 1421.6106933541594 638.9623624607921, 2020 470.96236246079206
+      L 2020 1220 L -20 1220 Z"
+      fill="#fdf8f6" stroke="#efe4df" stroke-width="1.2" opacity="0.98"/><path d="M -20 587.194135623984
+      C 590.538795106113 443.19413562398404, 1535.137597238645 755.194135623984, 2020 587.194135623984
+      L 2020 1220 L -20 1220 Z"
+      fill="#faf2ee" stroke="#efe4df" stroke-width="1.2" opacity="0.98"/><path d="M -20 693.3754350040108
+      C 646.3811124209315 549.3754350040108, 1468.3660455048084 861.3754350040108, 2020 693.3754350040108
+      L 2020 1220 L -20 1220 Z"
+      fill="#f6ede9" stroke="#efe4df" stroke-width="1.2" opacity="0.98"/><path d="M -20 794.3464491488412
+      C 535.0381762720644 650.3464491488412, 1567.5728526432067 962.3464491488412, 2020 794.3464491488412
+      L 2020 1220 L -20 1220 Z"
+      fill="#fff9f7" stroke="#efe4df" stroke-width="1.2" opacity="0.98"/></g>
+  
+    <g font-family="Georgia, 'Cormorant Garamond', serif">
+      <circle cx="921" cy="1062" r="4" fill="#ad051d"/>
+      <text x="50%" y="1068" text-anchor="middle" font-size="42"
+        fill="#262826" letter-spacing="1">Beyond Linen</text>
+      <text x="50%" y="1128" text-anchor="middle"
+        font-family="Helvetica, Arial, sans-serif" font-size="22"
+        fill="#8a7d78" letter-spacing="5">RHT · BEYOND LINEN</text>
+    </g>
+</svg>
